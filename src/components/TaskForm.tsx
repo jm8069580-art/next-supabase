@@ -1,7 +1,7 @@
 'use client'
 
 import { useTransition } from 'react'
-import { createTask } from '../app/dashboard/actions'
+import { createTask } from '@/app/dashboard/actions'
 
 export default function TaskForm() {
     const [isPending, startTransition] = useTransition()
